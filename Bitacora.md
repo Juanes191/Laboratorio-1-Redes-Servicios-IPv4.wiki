@@ -1,4 +1,4 @@
-### Juan Esteban Villalobos, Juan Sebastián Viracachá, Mariana Chacón
+### Juan Esteban Villalobos, Juan Sebastián Viracachá
 
 ## ARCHIVO 
 
@@ -9,9 +9,9 @@
 
 # Procedimiento
 
-Para la elaboración de este laboratorio se utilizó la topología de red empleada en el workshop #4 de este curso. Una vez montada la estructura se continuo el proceso realizando el cableado estructurado en la sala de redes y en la topología física. El segundo paso fue plantear la propuesta de división de la red por lo que se realizo el debido procedimiento teniendo en cuenta que cada VLAN requería 254 clientes.
+Para la elaboración de este laboratorio se utilizó la topología de red empleada en el Challenge #2 de este curso.
+![image](https://user-images.githubusercontent.com/94433515/219909835-46007238-7198-4892-b011-508c302a4a39.png)
 
-![image](https://user-images.githubusercontent.com/78554835/195761343-62e21e60-ff24-49c6-9583-edd6352c77e1.png)
 
 Seguido de esto se le asignó una IP a cada dispositivo correspondiente a su VLAN.
 

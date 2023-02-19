@@ -73,20 +73,11 @@ Se debe utilizar el protocolo de encapsulamiento IEEE 802.1Q o (dot1Q) utilizado
 ![image](https://user-images.githubusercontent.com/94433515/195956795-e3664325-fc5a-43b3-bb7c-e16bbfd555df.png)
 En las imagenes anteriormente mostradas se demuestra que hay un tráfico de paquetes dentro de la red.
 
-# Conclusiones
+# Conclusiones & Desafíos
 
-La practica de laboratorio nos permitió aplicar los conocimientos vistos en clase de subneteo y direccionamiento IPv4 en una red LAN, así mismo reforzar habilidades de cableado estructurado, configuración basica de dispositivos de red y uso de comandos de red.
+La practica de laboratorio nos permitió identificar situaciones de aplicación de diferentes protocolos de enrutamiento, asi mismo la aplicación de conocimientos previos como DHCP(Protocolo de configuración dinámica de host), DNS y entre otros.
 
-Por otro lado el switch #2 fue configurado de la misma manera que los demás sin emabargo, presenta una falla de conectividad a la que despues de examinarlo no fue posible encontrarle solución.
+Por otro lado, a pesar del intento de configurar los distintos dispositivos se presentaron diversas fallas de conectividad y no encontramos solución.
 
-# Desafíos
-A la hora de realizar las pruebas observamos que había dificultades a la hora de realizar conexión entre computadores de la misma Vlan y diferente Vlan, por ende tampoco funcionaba el TELNET, para solucionarlo, miramos las conexiones y no encontrábamos ningún error, entonces decidimos realizar el cableado haciendo el seguimiento y verificando que los cables si estuvieran correctamente conectados por medio de la descripción que nos brinda Packet tracer.
-Por otro lado, tuvimos un problema con la conexión de entre los switches y computadores debido a que consideramos innecesario hacer uso de los "Copper wall mount" debido a que íbamos a hacer una conexión directa, sin embargo, al hacerlo de esta forma no funcionaba. Después de hacer la misma conexión pero esta vez sí haciendo uso de este, nos funcionó correctamente.
-# Referencias
-[1] Subnetting Examples There are three types of subnetting examples I will show in this document: 1) Subnetting when given a. (s. f.). Recuperado 13 de Octubre de 2022, de https://docplayer.net/6714465-Subnetting-examples-there-are-three-types-of-subnetting-examples-i-will-show-in-this-document.html?classId=f93af03a-a8e8-434d-8f2f-44d977213e9b
-
-[2] Juan M. Aranda. Cisco Switch - Basic configuration. Slides
-
-[3] Telnet: ¿qué es y cómo se activa? (n.d.). IONOS Digital Guide. Recuperado Septiembre 26, 2022, de https://www.ionos.es/digitalguide/servidores/herramientas/telnet-el-protocolo-para-cualquier-plataforma/
 
 ‌

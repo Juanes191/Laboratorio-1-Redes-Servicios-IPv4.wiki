@@ -23,11 +23,9 @@ Se realizó la configuración básica de los switches y routers siguiendo la lis
 
 # Análisis y Resultados
 
-## Verificación direcciones IP 
+## Topologia Final
 
-**Comando IP CONFIG**
-
-![image](https://user-images.githubusercontent.com/78554835/195930158-62c0bbef-d430-455f-a7c3-7dbe076eaed9.png)
+![image](https://user-images.githubusercontent.com/94433515/219913294-51e42219-e394-43db-88da-c6de20f8e7c5.png)
 
 
 # Conclusiones & Desafíos

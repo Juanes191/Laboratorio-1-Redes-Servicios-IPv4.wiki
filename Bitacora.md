@@ -19,7 +19,7 @@ Seguido de esto se le asignó una IP a cada dispositivo correspondiente a su VLA
 
 ![image](https://user-images.githubusercontent.com/94433515/219909980-e58cef9e-19d0-4997-8d41-3d4fd92a8a58.png)
 
-Se realizó la configuración básica de los switches y router CISCo siguiendo la lista de comandos proporcionada en clase y se le asignaron las IP establecidas en la tabla anterior a cada interfaz de red. A partir de este punto se hicieron las respectivas verificaciones de los pasos mencionados anteriormente y por último la simulación para el análisis del trafico.
+Se realizó la configuración básica de los switches y routers siguiendo la lista de comandos y se le asignaron las IP establecidas en la tabla anterior a cada interfaz de red.
 
 # Análisis y Resultados
 

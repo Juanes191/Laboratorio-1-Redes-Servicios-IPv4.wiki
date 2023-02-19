@@ -14,7 +14,9 @@ Para la elaboración de este laboratorio se utilizó la topología de red emplea
 
 
 Seguido de esto se le asignó una IP a cada dispositivo correspondiente a su VLAN por medio del protocolo DHCP y a partir de las IP's del documento se realizó el subneteo.
+
 ![image](https://user-images.githubusercontent.com/94433515/219909970-f191c793-c65c-4357-8ed3-42393479d225.png)
+
 ![image](https://user-images.githubusercontent.com/94433515/219909980-e58cef9e-19d0-4997-8d41-3d4fd92a8a58.png)
 
 Se realizó la configuración básica de los switches y router CISCo siguiendo la lista de comandos proporcionada en clase y se le asignaron las IP establecidas en la tabla anterior a cada interfaz de red. A partir de este punto se hicieron las respectivas verificaciones de los pasos mencionados anteriormente y por último la simulación para el análisis del trafico.

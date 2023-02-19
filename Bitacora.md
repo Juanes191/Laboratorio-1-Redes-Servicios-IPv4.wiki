@@ -2,10 +2,10 @@
 
 ## ARCHIVO 
 
-[SOLUCIÓN PACKET TRACER](https://unisabanaedu-my.sharepoint.com/:u:/g/personal/marianachca_unisabana_edu_co/EZcsyzE6ZP9FrEIZkn6a8fEBDoDgRqC9ZJJc13DjO4wmlw?e=SXD2KM)
+[SOLUCIÓN PACKET TRACER](https://unisabanaedu-my.sharepoint.com/:f:/g/personal/juanvicl_unisabana_edu_co/Er77MktUyDBHqsp4N6t93uUBIokG2Ho78agTGdu8odRRIw?e=FivBsh)
 
 ## VIDEO 
-[VIDEO SOLUCIÓN](https://unisabanaedu-my.sharepoint.com/:v:/g/personal/marianachca_unisabana_edu_co/EbNFrWuAW69Fot4diC2Zk_EB9JfPnNvpPpJVV9FY_hFqYA?e=B4DAq0)
+[VIDEO SOLUCIÓN](https://unisabanaedu-my.sharepoint.com/:f:/g/personal/juanvicl_unisabana_edu_co/EqNOADYyDApCk6wi410usQYBGdH0SPibDQTIvn_6WDq50g?e=6oYRpc)
 
 # Procedimiento
 
